@@ -12,7 +12,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\..\repo\DataAccessServer\LibBO\LibBO.csproj" />
+    <ProjectReference Include="..\..\DataAccessServer\LibBO\LibBO.csproj" />
   </ItemGroup>
 
 </Project>
